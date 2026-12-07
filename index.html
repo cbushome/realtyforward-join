@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join Realty Forward | Independent Brokerage in Grove City, Ohio</title>
+<meta name="description" content="Realty Forward is a locally owned Central Ohio brokerage. Real training, real support, three simple commission plans. See if it fits how you work.">
+<meta property="og:title" content="Join Realty Forward">
+<meta property="og:description" content="Independence with real backup. Three simple commission plans. Locally owned in Grove City, Ohio.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#7DBA3C; --green-dark:#4F7F3C; --ink:#0F1621; --ink-2:#1E2733;
+    --gray:#5B6470; --line:#E3E7EC; --bg:#F6F8F5; --white:#fff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Urbanist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;font-size:17px}
+  a{color:var(--green-dark)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  header.top img{height:44px;display:block}
+  .btn{display:inline-block;background:var(--green-dark);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:8px;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+  .btn:hover{background:#426B32}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+
+  .hero{background:var(--ink);color:#fff;padding:72px 0 80px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .eyebrow{color:var(--green);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin:0 0 14px}
+  .hero h1{font-size:46px;line-height:1.08;margin:0 0 18px;font-weight:800}
+  .hero p.lead{font-size:19px;color:#C9D1DA;margin:0 0 26px;max-width:34em}
+  .hero ul.points{list-style:none;padding:0;margin:0 0 28px}
+  .hero ul.points li{padding:6px 0 6px 28px;position:relative;color:#E6EBF0}
+  .hero ul.points li:before{content:"";position:absolute;left:0;top:13px;width:14px;height:8px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+
+  .card{background:#fff;color:var(--ink);border-radius:14px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+  .card h2{margin:0 0 4px;font-size:24px}
+  .card .sub{margin:0 0 18px;color:var(--gray);font-size:15px}
+  form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  label{display:block;font-size:14px;font-weight:600;margin:12px 0 5px}
+  input,select,textarea{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #CBD2D9;border-radius:8px;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--green);border-color:var(--green)}
+  textarea{min-height:80px;resize:vertical}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--gray);margin-top:12px;line-height:1.45}
+  .consent input{width:auto;margin-top:3px}
+  .hp{position:absolute;left:-9999px}
+  form .btn{width:100%;margin-top:18px;padding:14px}
+  .fine{font-size:12px;color:var(--gray);margin-top:10px;text-align:center}
+  .msg{display:none;padding:14px;border-radius:8px;margin-top:14px;font-size:15px}
+  .msg.ok{display:block;background:#EEF7E6;color:#2F5121}
+  .msg.err{display:block;background:#FDECEC;color:#8A1F1F}
+
+  section{padding:76px 0}
+  section.alt{background:var(--bg)}
+  h2.sec{font-size:34px;margin:0 0 10px;line-height:1.15}
+  p.sec-sub{color:var(--gray);margin:0 0 36px;max-width:40em;font-size:18px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px}
+  .tile h3{margin:0 0 8px;font-size:20px}
+  .tile p{margin:0;color:var(--gray)}
+
+  .plans .plan{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column}
+  .plan .split{font-size:40px;font-weight:800;margin:0}
+  .plan .split small{font-size:16px;font-weight:600;color:var(--gray)}
+  .plan dl{margin:16px 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+  .plan dt{color:var(--gray)} .plan dd{margin:0;font-weight:700;text-align:right}
+  .plan .fit{color:var(--gray);font-size:15px;margin:auto 0 0}
+  .plan.feature{border:2px solid var(--green-dark);position:relative}
+  .plan.feature:after{content:"Broker's pick";position:absolute;top:-12px;left:24px;background:var(--green-dark);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px}
+  .note{margin-top:22px;color:var(--gray);font-size:15px}
+
+  .incl{columns:2;padding:0;list-style:none;margin:0}
+  .incl li{padding:8px 0 8px 30px;position:relative;break-inside:avoid}
+  .incl li:before{content:"";position:absolute;left:2px;top:15px;width:14px;height:8px;border-left:2.5px solid var(--green-dark);border-bottom:2.5px solid var(--green-dark);transform:rotate(-45deg)}
+
+  blockquote{margin:0;font-size:24px;line-height:1.35;font-weight:600;max-width:30em}
+  blockquote + p{color:var(--gray);margin-top:14px}
+
+  .cta{background:var(--ink);color:#fff;text-align:center}
+  .cta h2{font-size:34px;margin:0 0 10px}
+  .cta p{color:#C9D1DA;margin:0 0 26px}
+
+  footer{background:#0A0F17;color:#8C96A3;font-size:14px;padding:34px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+  footer a{color:#C9D1DA}
+
+  .tc{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+  .steps{list-style:none;margin:0;padding:0;counter-reset:st}
+  .steps li{position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:14px}
+  .steps li:last-child{border-left-color:transparent;padding-bottom:0}
+  .steps li:before{counter-increment:st;content:counter(st);position:absolute;left:-15px;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--green-dark);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+  .steps b{display:block;margin-bottom:2px}
+  .steps span{color:var(--gray);font-size:15.5px}
+  .youkeep{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-top:22px}
+  .youkeep p{margin:0;color:var(--gray);font-size:15.5px}
+  @media (max-width:900px){.tc{grid-template-columns:1fr}}
+  @media (max-width:900px){
+    .hero .wrap,.grid3,.grid2{grid-template-columns:1fr}
+    .hero h1{font-size:36px}
+    .incl{columns:1}
+    header.top .btn{padding:9px 14px;font-size:14px}
+  }
+  @media (max-width:520px){ form .row{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+        <a href="#top"><img src="logo.png" alt="Realty Forward"></a>
+    <a class="btn" href="#talk">Let's talk</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Locally owned in Grove City, Ohio</p>
+      <h1>Run your own business. With real backup behind you.</h1>
+      <p class="lead">Realty Forward is for agents who want independence and infrastructure, autonomy and accountability. No bureaucracy, no gimmicks, no corporate scripts.</p>
+      <ul class="points">
+        <li>Three simple commission plans and no annual fee. You pick the one that fits.</li>
+        <li>Training built around the work that actually pays.</li>
+        <li>A broker who answers the phone.</li>
+      </ul>
+      <a class="btn ghost" style="color:#fff;border-color:#fff" href="#plans">See the plans</a>
+    </div>
+
+    <div class="card" id="talk">
+      <h2>Have a quick conversation</h2>
+      <p class="sub">No pitch deck. Tell me a little about you and I'll reach out personally.</p>
+      <form id="leadForm" novalidate>
+        <div class="row">
+          <div><label for="first">First name</label><input id="first" name="first" autocomplete="given-name" required></div>
+          <div><label for="last">Last name</label><input id="last" name="last" autocomplete="family-name" required></div>
+        </div>
+        <div class="row">
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="phone">Mobile phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <label for="referrer">Who referred you? (optional)</label>
+        <input id="referrer" name="referrer" placeholder="Agent's name, if someone sent you">
+        <input type="hidden" id="ref_code" name="ref_code">
+        <div class="row">
+          <div>
+            <label for="licensed">Licensed?</label>
+            <select id="licensed" name="licensed" required>
+              <option value="">Select</option>
+              <option value="Yes">Yes</option>
+              <option value="In school">In pre-licensing</option>
+              <option value="No">Not yet</option>
+            </select>
+          </div>
+          <div>
+            <label for="interest">What brings you here?</label>
+            <select id="interest" name="interest" required>
+              <option value="">Select</option>
+              <option value="Joining">Thinking about switching</option>
+              <option value="Just exploring">Just exploring</option>
+              <option value="Getting licensed">Getting licensed</option>
+            </select>
+          </div>
+        </div>
+        <label for="brokerage">Current brokerage (optional)</label>
+        <input id="brokerage" name="brokerage" autocomplete="organization">
+        <label for="note">Anything you want me to know? (optional)</label>
+        <textarea id="note" name="note"></textarea>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label class="consent"><input type="checkbox" name="sms_txn" value="Yes">
+          <span>I agree to receive informational text messages from Realty Forward about my inquiry, appointment reminders, and follow-up. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help or STOP to opt out.</span></label>
+        <label class="consent"><input type="checkbox" name="sms_mkt" value="Yes">
+          <span>I agree to receive occasional marketing text messages from Realty Forward. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help or STOP to opt out.</span></label>
+
+        <button class="btn" type="submit" id="submitBtn">Send</button>
+        <p class="fine">Consent to texts is not required to submit. Your info stays with Realty Forward. <a href="privacy.html">Privacy &amp; SMS terms</a></p>
+        <div class="msg" id="formMsg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">What you actually get</h2>
+    <p class="sec-sub">If it doesn't save you time or make you money, we don't bother with it.</p>
+    <div class="grid3">
+      <div class="tile"><h3>Real training</h3><p>Practical and personal. Structuring tough offers, negotiating with confidence, building a presence that brings in business. New or experienced, the goal is results.</p></div>
+      <div class="tile"><h3>Support without babysitting</h3><p>Tricky clause, marketing that converts, picking the right tech. We back you up so you don't have to wear every hat.</p></div>
+      <div class="tile"><h3>Systems that work</h3><p>CRM, transaction management, lead funnels and client tracking, already set up. We use what works and help you master it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="plans">
+  <div class="wrap plans">
+    <h2 class="sec">Keep more of what you earn</h2>
+    <p class="sec-sub">Three straightforward plans. Pick the one that matches how you work.</p>
+        <div class="grid3">
+      <div class="plan feature">
+        <p class="split">85/15</p>
+        <dl><dt>Cap</dt><dd>$7,200</dd><dt>Monthly fee</dt><dd>$100</dd><dt>Max per year</dt><dd>$8,400</dd></dl>
+        <p class="fit">Highest split from your first deal, and a flat monthly fee that covers your costs so there are no surprises. Built for steady producers.</p>
+      </div>
+      <div class="plan">
+        <p class="split">80/20</p>
+        <dl><dt>Cap</dt><dd>$8,000</dd><dt>Monthly fee</dt><dd>$25</dd><dt>Max per year</dt><dd>$8,300</dd></dl>
+        <p class="fit">For agents building momentum or scaling up.</p>
+      </div>
+      <div class="plan">
+        <p class="split">50/50</p>
+        <dl><dt>Cap</dt><dd>$5,000</dd><dt>Monthly fee</dt><dd>$50</dd><dt>Max per year</dt><dd>$5,600</dd></dl>
+        <p class="fit">For experienced or part-time agents who want a low, fast cap.</p>
+      </div>
+    </div>
+    <p class="note"><strong>No annual fee.</strong> No surprise bill every January. $95 compliance fee per file covers required file review and risk management. Optional <a href="#tc">in-house transaction coordination</a> is available, priced per file by service level.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid2" style="align-items:center">
+    <div>
+      <h2 class="sec">Every plan includes</h2>
+      <ul class="incl">
+        <li>Compliance review and broker oversight</li>
+        <li>Modern CRM and marketing tools</li>
+        <li>Lead management and automation training</li>
+        <li>Structured onboarding with real coaching</li>
+        <li>A no-ego culture that keeps you moving</li>
+        <li>Office in Grove City</li>
+      </ul>
+    </div>
+    <div>
+      <blockquote>"I know I can do more, but I'm not getting the right backup."</blockquote>
+      <p>We hear that from agents all the time. You don't need a miracle. You need a team that shows up and a system that works. We've helped agents reset, rebuild and relaunch with guidance that's direct and focused on results.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="tc">
+  <div class="wrap tc">
+    <div>
+      <p style="display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:14px;padding:5px 12px;border-radius:20px;margin:0 0 14px">Optional add-on · modest per-file fee</p>
+      <h2 class="sec">In-house transaction coordination</h2>
+      <p class="sec-sub" style="margin-bottom:18px">Not included in your plan, and not required. It's there when you want it. Most agents don't lose deals at the offer. They lose hours, and sometimes clients, in the five weeks after it.</p>
+      <p style="color:var(--gray);margin:0 0 14px">Our TC works in the same office, on the same systems, with the same compliance team reviewing your file. Nobody new to onboard, no third party learning your deals from scratch.</p>
+      <p style="color:var(--ink);margin:0"><strong>You pay a modest fee per file, only on the deals you hand off.</strong> <span style="color:var(--gray)">The fee depends on service level (buyer, seller or dual). Use it on every deal, only in your busy months, or not at all.</span></p>
+      <div class="youkeep">
+        <b>What stays with you</b>
+        <p>Your client relationship, your advice and every negotiation. The TC handles the facts, the paperwork and the follow-up, and sends anything else back to you.</p>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>Offer and listing setup</b><span>Prepares offer paperwork from your details, sets up the file, and for listings loads the MLS, disclosures and showing setup.</span></li>
+      <li><b>Under contract</b><span>Sends every party the timeline, introduces themselves to your client, lender and title, and tracks earnest money.</span></li>
+      <li><b>Inspections and repairs</b><span>Coordinates scheduling and access, collects reports, and prepares the addenda once you've negotiated the terms.</span></li>
+      <li><b>Appraisal and lending</b><span>Stays on the lender for dates and documents so deadlines don't slip past you.</span></li>
+      <li><b>Closing</b><span>Locks the closing appointment, reviews the settlement statement for your commission and fees, and coordinates keys and utilities reminders.</span></li>
+      <li><b>File closed out</b><span>Collects the final documents, submits for compliance and your commission request, and closes the listing in MLS.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Real culture. No ego.</h2>
+    <p class="sec-sub" style="margin-bottom:0">You don't have to fake it to fit in here. We're agents who show up, get to work and look out for each other. We believe in transparency, tenacity and caring about our communities. If you've ever felt like you care more than the people around you, you'll fit in fine.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <img src="logo-white.png" alt="Realty Forward" style="height:64px;display:block;margin:0 auto 22px">
+    <h2>Ready to see if it fits?</h2>
+    <p>Fifteen minutes, no pressure. Worst case you leave with a few good ideas.</p>
+    <a class="btn" href="#talk">Start the conversation</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="logo-white.png" alt="Realty Forward" style="height:44px;display:block;margin-bottom:8px">3407 Grant Ave, 2nd Floor, Grove City, OH 43123</div>
+        <div>Kelly Hamilton, Broker/Owner<br><a href="tel:+13802910969">(380) 291-0969</a> · <a href="mailto:kelly@realtyforward.com">kelly@realtyforward.com</a></div>
+    <div><a href="privacy.html">Privacy &amp; SMS terms</a><br>Equal Housing Opportunity</div>
+  </div>
+</footer>
+
+<script>
+/* Intake goes to the Google Form that feeds the Applicants tab of the recruiting Sheet.
+   Form must be published and open to anyone with the link, or posts are rejected. */
+const FORM_ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSdGWYtpXS6iZ2T5b6oaaEUKIbpEu0YXJfbO2PmKXQqBFtuYcQ/formResponse";
+const ENTRY = {
+  first:"entry.1634573066", last:"entry.2013970833", email:"emailAddress", phone:"entry.314197899",
+  licensed:"entry.159034190", interest:"entry.422683952", brokerage:"entry.173529843", note:"entry.969095142",
+  sms_txn:"entry.1504698948", sms_mkt:"entry.1391267000",
+  referrer:"entry.923934015"
+};
+
+const f = document.getElementById('leadForm');
+const msg = document.getElementById('formMsg');
+const btn = document.getElementById('submitBtn');
+
+/* Agent referral links: join.realtyforward.com/?ref=Brian%20Parks (full name as on Our agents)
+   Prefills "Who referred you?" and keeps the raw code so credit holds even if they edit the name. */
+{
+  const ref = (new URLSearchParams(location.search).get('ref') || '').trim().slice(0, 60);
+  if (ref) {
+    const clean = ref.replace(/[^A-Za-z0-9 ._'-]/g, '');
+    f.ref_code.value = clean;
+    f.referrer.value = clean.replace(/[-_.]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+    const sub = document.querySelector('.card .sub');
+    sub.textContent = f.referrer.value + ' sent you here. Tell me a little about you and I\'ll reach out personally.';
+  }
+}
+
+f.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  msg.className = 'msg';
+  if (f.website.value) return; // bot trap
+  for (const el of f.querySelectorAll('[required]')) {
+    if (!el.value.trim()) { el.focus(); msg.className='msg err'; msg.textContent='Please fill in the required fields.'; return; }
+  }
+  if (!/^\S+@\S+\.\S+$/.test(f.email.value)) { f.email.focus(); msg.className='msg err'; msg.textContent='That email doesn\'t look right.'; return; }
+  if (f.phone.value.replace(/\D/g,'').length < 10) { f.phone.focus(); msg.className='msg err'; msg.textContent='Please enter a 10 digit phone number.'; return; }
+
+  const body = new URLSearchParams();
+  // One referral field: typed name, plus the link's code if they changed the name, so credit holds.
+  const code = f.ref_code.value, typed = f.referrer.value.trim();
+  const refOut = code && typed.toLowerCase() !== code.replace(/[-_.]+/g,' ').toLowerCase()
+    ? (typed ? typed + ' (link: ' + code + ')' : 'link: ' + code) : typed;
+  for (const [k, id] of Object.entries(ENTRY)) {
+    if (k === 'referrer') { if (refOut) body.append(id, refOut); continue; }
+    const el = f.elements[k];
+    if (el.type === 'checkbox') { if (el.checked) body.append(id, 'Yes'); continue; }
+    const v = el.value.trim();
+    if (v) body.append(id, v);
+  }
+  btn.disabled = true; btn.textContent = 'Sending...';
+  try {
+    await fetch(FORM_ACTION, { method:'POST', mode:'no-cors', body });
+    const keepRef = [f.referrer.value, f.ref_code.value];
+    f.reset();
+    [f.referrer.value, f.ref_code.value] = keepRef;
+    msg.className = 'msg ok';
+    msg.textContent = 'Got it. I\'ll reach out personally within one business day. Kelly';
+  } catch (err) {
+    msg.className = 'msg err';
+    msg.textContent = 'Something went wrong. Call or text (380) 291-0969 and I\'ll take care of you.';
+  } finally {
+    btn.disabled = false; btn.textContent = 'Send';
+  }
+});
+</script>
+</body>
+</html>
